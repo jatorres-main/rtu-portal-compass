@@ -1,0 +1,110 @@
+#til {
+    text-align: center;
+}
+
+nav {
+  background-color: #ffffff;
+  width: 320px;
+  height: 100vh;
+  padding: 12px 16px;
+  margin: 0;
+  box-sizing: border-box;
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  overflow-y: auto;
+}
+#studserv {
+  align-items: center;
+   justify-content: space-between;
+  
+}
+
+.guide-heading {
+  position: relative;
+  grid-column: 2;
+  grid-row: 1;
+  height: 78px;
+  background: #ffffff;
+  border-bottom: 2px solid #efe1b2;
+  box-sizing: border-box;
+  padding: 14px 100px;
+  z-index: 2;
+}
+
+.guide-heading-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 50px;
+}
+
+.guide-heading h2 {
+  margin: 0;
+  color: #111827;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.guide-help {
+  width: 24px;
+  height: 24px;
+  border: 1.5px solid #9ca3af;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #374151;
+  font: 700 14px/20px system-ui, sans-serif;
+  cursor: help;
+}
+
+.guide-help:hover,
+.guide-help:focus-visible {
+  border-color: #c9ab55;
+  background: #fffaf0;
+}
+
+.guide-tooltip {
+  position: absolute;
+  top: 11px;
+  left: 410px;
+  width: 245px;
+  min-height: 58px;
+  box-sizing: border-box;
+  padding: 14px 18px;
+  border-radius: 8px;
+  background: #1f63a8;
+  color: #ffffff;
+  font-size: 13px;
+  line-height: 1.55;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-4px);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.guide-section {
+  margin: 30px 0 20px;
+}
+
+.guide-section-label {
+  margin: 0 0 6px;
+  color: #305CDE;
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+.guide-section-description {
+  margin: 0;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.guide-heading.tooltip-open .guide-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}

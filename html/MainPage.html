@@ -1,0 +1,169 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <Title>RTU PORTAL V2</Title>
+         <link rel = "stylesheet" href = "../css/Style.css">
+         <link rel = "stylesheet" href = "../css/position.css">
+        <script src = "../javascript/but_status.js" defer></script>
+        <script src="../javascript/mobile-nav.js" defer></script>
+        <script type="module" src="../javascript/logout.js"></script>
+        <script src="../javascript/profile-tabs.js" defer></script>
+        <script src="../javascript/step-animation.js" defer></script>
+        <script type="module" src="../javascript/profile-data.js"></script>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    </head>
+    <body class="profile-page">
+        <nav id="sidebar">
+        <h1><a href="MainPage.html" aria-label="Go to profile"><img id = "logo" src="Logo.png" width="60" height="60" alt="RTU Logo"></a>
+     <span>RTU Portal Compass<small>Student portal guide</small></span></h1>
+        <h3 id = "studserv">YOUR GUIDE</h3>
+        <br>
+        <p>Accounts Receivable</p>
+        <a href = "Payment.html" id= "payment" class = "hov" ><span class="material-icons">home</span>Payment Report</a> 
+
+        <p>Enrollment Support</p>
+        <a href = "Enrollment.html" id = "enroll" class = "hov" ><span class="material-icons">assignment</span>Enrollment / Registration</a> 
+
+        <p>Student Services</p>
+        <a href = "Individual_Evaluation.html" id= "indiv_rep" class = "hov" ><span class="material-icons">today</span>Individual Evaluation Report</a> 
+        <a href = "Online_Clearance.html" id= "clearance" class = "hov" ><span class="material-icons">doorbell</span>Online Clearance Request</a> 
+
+        <p>Utilities</p>
+        <a href = "Change_Password.html" id= "changepass" class = "hov" ><span class="material-icons">security</span>Change Own Password</a>
+
+        <div class="sidebar-actions">
+            <a href="Contact_Us.html" id="contact" class="hov"><span class="material-icons">contact_support</span>Contact Us</a>
+            <button type="button" id="logout-button" class="hov logout-button"><span class="material-icons">logout</span>Log Out</button>
+        </div>
+        </nav>
+
+        <header class="guide-heading">
+            <div class="guide-heading-title">
+                <button class="mobile-nav-toggle" id="menuButton" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
+                    <span class="material-icons" aria-hidden="true">menu</span>
+                </button>
+                <h2>My Profile</h2>
+                <button class="guide-help" type="button" aria-label="About the portal guide" aria-expanded="false">?</button>
+            </div>
+            <div class="guide-tooltip" role="tooltip">
+                The portal guide helps you understand campus tools and where to find them.
+            </div>
+        </header>
+        <div class="mobile-nav-overlay" id="overlay" aria-hidden="true"></div>
+        
+        <main class="profile-layout">
+            <h3>My Profile</h3>
+            <aside class="profile-summary profile-card" aria-label="Student summary">
+                <div class="profile-avatar" aria-hidden="true">ST</div>
+                <h2 class="profile-name" data-profile-field="Full Name">Student Name</h2>
+                <p class="profile-program" data-academic-field="program">—</p>
+                <p class="profile-student-number" data-profile-field="Student Number">Student number</p>
+                <p class="profile-campus"><span class="status-dot"></span>Pasig Campus</p>
+
+                <hr class="profile-divider">
+
+                <dl class="summary-fields">
+                    <div>
+                        <dt>College</dt>
+                        <dd data-academic-field="college">—</dd>
+                    </div>
+                    <div>
+                        <dt>Year level / status</dt>
+                        <dd data-academic-summary="year-level-status">—</dd>
+                    </div>
+                    <div>
+                        <dt>Enrolled term</dt>
+                        <dd data-academic-field="enrolled term">—</dd>
+                    </div>
+                    <div>
+                        <dt>Block / enrollment status</dt>
+                        <dd data-academic-summary="block-enrollment-status">—</dd>
+                    </div>
+                </dl>
+            </aside>
+
+            <section class="profile-details profile-card" aria-label="Student details">
+                <p id="profile-status" class="profile-status" role="status" aria-live="polite">
+                    Loading your profile...
+                </p>
+                <div class="profile-tabs" role="tablist" aria-label="Profile details">
+                    <button class="profile-tab" id="personal-tab" type="button" role="tab"
+                            aria-controls="personal-panel" aria-selected="true">Personal information</button>
+                    <button class="profile-tab" id="academic-tab" type="button" role="tab"
+                            aria-controls="academic-panel" aria-selected="false" tabindex="-1">Academic details</button>
+                </div>
+
+                <section class="profile-panel" id="personal-panel" role="tabpanel"
+                         aria-labelledby="personal-tab">
+                    <dl class="detail-fields">
+                        <div>
+                            <dt>Full name</dt>
+                            <dd data-profile-field="Full Name">—</dd>
+                        </div>
+                        <div>
+                            <dt>Student number</dt>
+                            <dd data-profile-field="Student Number">—</dd>
+                        </div>
+                        <div>
+                            <dt>Date of birth</dt>
+                            <dd data-profile-field="Date of Birth">—</dd>
+                        </div>
+                        <div>
+                            <dt>Gender</dt>
+                            <dd data-profile-field="Gender">—</dd>
+                        </div>
+                        <div>
+                            <dt>Email address</dt>
+                            <dd data-profile-field="Email Address">—</dd>
+                        </div>
+                        <div>
+                            <dt>Contact number</dt>
+                            <dd data-profile-field="Contact Number">—</dd>
+                        </div>
+                        <div class="address-field">
+                            <dt>Home address</dt>
+                            <dd data-profile-field="Home Address">—</dd>
+                        </div>
+                    </dl>
+                </section>
+
+                <section class="profile-panel" id="academic-panel" role="tabpanel"
+                         aria-labelledby="academic-tab" hidden>
+                    <dl class="detail-fields">
+                        <div>
+                            <dt>College</dt>
+                            <dd data-academic-field="college">—</dd>
+                        </div>
+                        <div>
+                            <dt>Program</dt>
+                            <dd data-academic-field="program">—</dd>
+                        </div>
+                        <div>
+                            <dt>Year level</dt>
+                            <dd data-academic-field="year level">—</dd>
+                        </div>
+                        <div>
+                            <dt>Enrollment status</dt>
+                            <dd data-academic-field="enrollment status">—</dd>
+                        </div>
+                        <div>
+                            <dt>Enrolled term</dt>
+                            <dd data-academic-field="enrolled term">—</dd>
+                        </div>
+                        <div>
+                            <dt>Block</dt>
+                            <dd data-academic-field="block">—</dd>
+                        </div>
+                    </dl>
+                </section>
+
+                <p class="profile-note">
+                    <span class="material-icons" aria-hidden="true">error_outline</span>
+                    Need to update your information? Contact the Office of the University Registrar.
+                </p>
+            </section>
+        </main>
+
+    </body>
+</html>

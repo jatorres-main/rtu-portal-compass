@@ -1,0 +1,204 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <Title>RTU PORTAL V2</Title>
+         <link rel = "stylesheet" href = "../css/Style.css">
+         <link rel = "stylesheet" href = "../css/position.css">
+        <script src = "../javascript/but_status.js" defer></script>
+        <script src="../javascript/mobile-nav.js" defer></script>
+        <script src="../javascript/step-animation.js" defer></script>
+        <script type="module" src="../javascript/logout.js"></script>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    </head>
+    <body>
+        <nav id="sidebar">
+        <h1><a href="MainPage.html" aria-label="Go to profile"><img id = "logo" src="Logo.png" width="60" height="60" alt="RTU Logo"></a>
+     <span>RTU Portal Compass<small>Student portal guide</small></span></h1>
+        <h3 id = "studserv">YOUR GUIDE</h3>
+        <br>
+        <p>Accounts Receivable</p>
+        <a href = "Payment.html" id= "payment" class = "hov" ><span class="material-icons">home</span>Payment Report</a> 
+
+        <p>Enrollment Support</p>
+        <a href = "Enrollment.html" id = "enroll" class = "hov" ><span class="material-icons">assignment</span>Enrollment / Registration</a> 
+
+        <p>Student Services</p>
+        <a href = "Individual_Evaluation.html" id= "indiv_rep" class = "hov" ><span class="material-icons">today</span>Individual Evaluation Report</a> 
+        <a href = "Online_Clearance.html" id= "clearance" class = "hov" ><span class="material-icons">doorbell</span>Online Clearance Request</a> 
+
+        <p>Utilities</p>
+        <a href = "Change_Password.html" id= "changepass" class = "hov" ><span class="material-icons">security</span>Change Own Password</a>
+
+        <div class="sidebar-actions">
+            <a href="Contact_Us.html" id="contact" class="hov"><span class="material-icons">contact_support</span>Contact Us</a>
+            <button type="button" id="logout-button" class="hov logout-button"><span class="material-icons">logout</span>Log Out</button>
+        </div>
+        </nav>
+
+        <header class="guide-heading">
+            <div class="guide-heading-title">
+                <button class="mobile-nav-toggle" id="menuButton" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
+                    <span class="material-icons" aria-hidden="true">menu</span>
+                </button>
+                <h2>Payment Report</h2>
+                <button class="guide-help" type="button" aria-label="About the portal guide" aria-expanded="false">?</button>
+            </div>
+            <div class="guide-tooltip" role="tooltip">
+                The portal guide helps you understand campus tools and where to find them.
+            </div>
+        </header>
+        <div class="mobile-nav-overlay" id="overlay" aria-hidden="true"></div>
+        <main class="clearance-guide">
+            <h1>Payment Report</h1>
+            <p class="guide-intro">
+                Follow the steps below to review your payment report and learn how to purchase books.
+            </p>
+
+            <details class="guide-step">
+                <summary>
+                    <div class="step-heading">
+                        <h2>Step 1: Log In to the Student Portal</h2>
+                        <p>Use your student username and password to sign in.</p>
+                    </div>
+                    <span class="step-arrow" aria-hidden="true">›</span>
+                </summary>
+                <div class="step-content">
+                    <img src="../images/Payment%20Report-1.jpg" alt="Student portal login with a reminder to use your username and password">
+                    <p>Enter your student portal username and password credentials to log in.</p>
+                </div>
+            </details>
+
+            <details class="guide-step">
+                <summary>
+                    <div class="step-heading">
+                        <h2>Step 2: Review Your Payment Report</h2>
+                        <p>Check the direct payments recorded by the cashier.</p>
+                    </div>
+                    <span class="step-arrow" aria-hidden="true">›</span>
+                </summary>
+                <div class="step-content">
+                    <img src="../images/Payment%20Report-2.jpg" alt="Payment report showing payment details and total amount">
+                    <p>The report lists recorded payments, including the school year and semester, order number, date, paid items, and totals.</p>
+                </div>
+            </details>
+
+            <details class="guide-step">
+                <summary>
+                    <div class="step-heading">
+                        <h2>Step 3: Understand Your Payment Report</h2>
+                        <p>See what each field in the report means.</p>
+                    </div>
+                    <span class="step-arrow" aria-hidden="true">›</span>
+                </summary>
+                <div class="step-content">
+                    <img src="../images/Payment%20Report-3.jpg" alt="Annotated payment report identifying report fields">
+                    <p>The annotations explain the school year and semester, order number, date, paid items, and payment totals.</p>
+                </div>
+            </details>
+
+            <section class="guide-section">
+                <h2 class="guide-section-label">Guided Steps: How to Buy from BAU</h2>
+                <p class="guide-section-description">Follow these steps to complete the book purchase process, from preparing the form to paying and photocopying your receipt.</p>
+            </section>
+
+            <details class="guide-step">
+                <summary>
+                    <div class="step-heading">
+                        <h2>Payment Book: Step 1 — The Pasig Campus Map Guide</h2>
+                        <p>Use the map to find the print stall, BAU, and cashier.</p>
+                    </div>
+                    <span class="step-arrow" aria-hidden="true">›</span>
+                </summary>
+                <div class="step-content">
+                    <img src="../images/PaymentBook-Step%201.jpg" alt="Pasig campus map showing the print stall, BAU, and cashier">
+                    <p>Use this campus map to locate the places involved in the book purchase process.</p>
+                </div>
+            </details>
+
+            <details class="guide-step">
+                <summary>
+                    <div class="step-heading">
+                        <h2>Payment Book: Step 2 — Start the Book Purchase Process</h2>
+                        <p>Locate the print stall, BAU, and cashier on the campus map.</p>
+                    </div>
+                    <span class="step-arrow" aria-hidden="true">›</span>
+                </summary>
+                <div class="step-content">
+                    <img src="../images/PaymentBook-Step%202.jpg" alt="Campus map introducing the book purchase process">
+                    <p>The map shows the print stall, BAU, and cashier locations for the book purchase process.</p>
+                </div>
+            </details>
+
+            <details class="guide-step">
+                <summary>
+                    <div class="step-heading">
+                        <h2>Payment Book: Step 3 — Get the Book Form</h2>
+                        <p>Visit the print stall to get a form for acquiring books.</p>
+                    </div>
+                    <span class="step-arrow" aria-hidden="true">›</span>
+                </summary>
+                <div class="step-content">
+                    <img src="../images/Paymentbook-Step%203.jpg" alt="Campus map pointing to the print stall">
+                    <p>Visit the print stall to get the form for acquiring books.</p>
+                </div>
+            </details>
+
+            <details class="guide-step">
+                <summary>
+                    <div class="step-heading">
+                        <h2>Payment Book: Step 4 — Fill Out the Form</h2>
+                        <p>Complete the form with the requested book and professor information.</p>
+                    </div>
+                    <span class="step-arrow" aria-hidden="true">›</span>
+                </summary>
+                <div class="step-content">
+                    <img src="../images/Paymentbook-Step%204.jpg" alt="Campus map accompanying instructions for completing the book form">
+                    <p>Enter the book code, book title, book price, and professor name. Check the BAU post for book updates.</p>
+                </div>
+            </details>
+
+            <details class="guide-step">
+                <summary>
+                    <div class="step-heading">
+                        <h2>Payment Book: Step 5 — Get the BAU Signature</h2>
+                        <p>Take your completed form to BAU and get it signed.</p>
+                    </div>
+                    <span class="step-arrow" aria-hidden="true">›</span>
+                </summary>
+                <div class="step-content">
+                    <img src="../images/Paymentbook-Step%205.jpg" alt="Campus map pointing to BAU for the required signature">
+                    <p>Go to BAU and get the form signed.</p>
+                </div>
+            </details>
+
+            <details class="guide-step">
+                <summary>
+                    <div class="step-heading">
+                        <h2>Payment Book: Step 6 — Pay the Total Amount</h2>
+                        <p>Bring the signed form to the cashier and pay the total amount.</p>
+                    </div>
+                    <span class="step-arrow" aria-hidden="true">›</span>
+                </summary>
+                <div class="step-content">
+                    <img src="../images/PaymentBook-Step%206.jpg" alt="Campus map pointing to the cashier for payment">
+                    <p>Pay the total amount at the cashier.</p>
+                </div>
+            </details>
+
+            <details class="guide-step">
+                <summary>
+                    <div class="step-heading">
+                        <h2>Payment Book: Step 7 — Xerox the Receipt</h2>
+                        <p>After payment, return to the print stall and photocopy your receipt.</p>
+                    </div>
+                    <span class="step-arrow" aria-hidden="true">›</span>
+                </summary>
+                <div class="step-content">
+                    <img src="../images/PaymentBook-Step%207.jpg" alt="Campus map indicating where to photocopy the payment receipt">
+                    <p>After paying, follow the map to the print stall and photocopy your receipt.</p>
+                </div>
+            </details>
+        </main>
+    </body>
+</html>
